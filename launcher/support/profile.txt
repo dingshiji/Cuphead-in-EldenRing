@@ -1,0 +1,14 @@
+profileVersion = "v1"
+savefile = "ER_Cuphead_Portable.sl2"
+start_online = false
+disable_arxan = true
+
+[[supports]]
+game = "eldenring"
+
+[[packages]]
+path = 'mod'
+
+[[natives]]
+path = 'native/cuphead-runtime73.dll'
+optional = false
